@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz - Flash Quiz Card</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <section class="landing">
+    <div class="landing-content">
+      <h1 class="hero">Flash Quiz</h1>
+      <p class="tagline">Answer the questions and test your skills</p>
+      <div class="card" id="quiz-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <p id="question">Loading question...</p>
+          </div>
+          <div class="card-back">
+            <ul id="options"></ul>
+          </div>
+        </div>
+      </div>
+      
+      <button id="next-btn" class="btn">Next</button>
+    </div>
+  </section>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
