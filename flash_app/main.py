@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, simpledialog
 import random, json, os, threading, time, math
 
-# Safe import for sound; won’t crash if missing
+# Safe import for sound; won’t crash if missing.
 try:
     from playsound import playsound
 except ImportError:
