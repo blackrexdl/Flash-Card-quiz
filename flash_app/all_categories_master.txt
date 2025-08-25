@@ -1,0 +1,120 @@
+
+# ==== Government Questions.Txt ====
+
+Who is known as the Father of the Indian Constitution?|B.R. Ambedkar|Mahatma Gandhi|Jawaharlal Nehru|Sardar Patel
+Which is the upper house of the Indian Parliament?|Rajya Sabha|Lok Sabha|Vidhan Sabha|Gram Sabha
+Which Article gives the Right to Equality in India?|Article 14|Article 19|Article 21|Article 370
+Who was the first President of India?|Dr. Rajendra Prasad|Sarvepalli Radhakrishnan|Zakir Hussain|APJ Abdul Kalam
+What is the minimum age for voting in India?|18 years|21 years|25 years|16 years
+Which is the highest court in India?|Supreme Court|High Court|District Court|Civil Court
+Who is the head of the Union Cabinet?|Prime Minister|President|Chief Justice|Governor
+Which constitutional body conducts elections in India?|Election Commission|Parliament|Supreme Court|CAG
+Who has the power to dissolve the Lok Sabha?|President|Prime Minister|Speaker|Chief Justice
+Which Article provides Right to Freedom of Speech?|Article 19|Article 14|Article 21|Article 32
+Who was the first woman Prime Minister of India?|Indira Gandhi|Sarojini Naidu|Pratibha Patil|Sonia Gandhi
+Who appoints the Governor of a state?|President|Prime Minister|Chief Minister|Chief Justice
+Who was the first Prime Minister of India?|Jawaharlal Nehru|Mahatma Gandhi|Sardar Patel|Subhas Chandra Bose
+Which schedule of the Constitution contains languages?|Eighth Schedule|First Schedule|Tenth Schedule|Fourth Schedule
+Who presents the Union Budget in Parliament?|Finance Minister|Prime Minister|President|Speaker
+How many Fundamental Duties are there in the Constitution?|11|9|7|12
+Which is the longest written constitution in the world?|Indian Constitution|US Constitution|UK Constitution|French Constitution
+Who can impose Emergency in India?|President|Prime Minister|Supreme Court|Parliament
+How many members are in Lok Sabha (max)?|552|545|500|600
+Who is the Commander-in-Chief of the Armed Forces?|President|Prime Minister|Defence Minister|Chief of Army Staff
+
+
+# ==== Human Basics Questions.Txt ====
+
+How many bones are in the adult human body?|206|210|200|201
+Which is the largest organ of the human body?|Skin|Liver|Brain|Heart
+What is the normal body temperature in Celsius?|37°C|36°C|38°C|39°C
+How many chambers are in the human heart?|4|2|3|5
+Which vitamin is produced when skin is exposed to sunlight?|Vitamin D|Vitamin C|Vitamin B12|Vitamin A
+How many teeth does a normal adult human have?|32|28|30|36
+Which blood group is known as the universal donor?|O Negative|O Positive|AB Positive|B Negative
+What is the average human blood volume in liters?|5 liters|4 liters|6 liters|7 liters
+What is the hardest substance in the human body?|Tooth enamel|Bone|Nails|Hair
+How many pairs of ribs are in the human body?|12|10|14|11
+Which is the smallest bone in the human body?|Stapes|Femur|Ulna|Radius
+Which gas do humans inhale for survival?|Oxygen|Carbon Dioxide|Nitrogen|Hydrogen
+Which blood cells fight infections in the body?|White blood cells|Red blood cells|Platelets|Plasma
+What is the scientific name of the human heart’s pumping sound?|Lub-dub|Tick-tock|Boom-boom|Swish
+How many chromosomes do humans have?|46|44|48|42
+Which is the largest internal organ of the human body?|Liver|Heart|Kidney|Lungs
+Which is the control center of the human body?|Brain|Spinal Cord|Heart|Nerves
+What is the normal pH value of human blood?|7.4|6.8|8.0|7.0
+Which system controls body movements?|Nervous System|Circulatory System|Digestive System|Respiratory System
+Which muscle is known as the strongest in the human body?|Jaw (Masseter)|Heart|Biceps|Gluteus
+
+
+# ==== Social Life Questions.Txt ====
+
+What is the smallest unit of society?|Family|Village|Community|Individual
+Which festival is known as the Festival of Lights?|Diwali|Holi|Eid|Christmas
+Which country is called the Land of the Rising Sun?|Japan|China|Korea|Thailand
+Which sport is called the 'Gentleman’s Game'?|Cricket|Football|Tennis|Golf
+Which day is celebrated as International Yoga Day?|21 June|15 August|1 January|5 September
+What is the main language spoken in Brazil?|Portuguese|Spanish|English|French
+Which is the world’s most spoken language?|English|Mandarin|Hindi|Spanish
+Which city is known as the 'City of Love'?|Paris|Venice|New York|Rome
+What is the currency of Japan?|Yen|Won|Dollar|Rupee
+Which festival marks the end of Ramadan?|Eid-ul-Fitr|Diwali|Holi|Christmas
+Which day is observed as International Women’s Day?|8 March|15 August|5 June|10 December
+Which is the national game of India?|Hockey|Cricket|Football|Kabaddi
+Which country is famous for its pyramids?|Egypt|Mexico|India|Greece
+Which continent is known as the Dark Continent?|Africa|Asia|South America|Australia
+What is the most popular social media platform in the world?|Facebook|Twitter|Instagram|TikTok
+Which day is celebrated as World Environment Day?|5 June|8 March|21 April|10 October
+Which festival is known as the Festival of Colors?|Holi|Diwali|Baisakhi|Onam
+Which is the world’s largest democracy?|India|USA|UK|China
+Which city is known as the Financial Capital of India?|Mumbai|Delhi|Chennai|Kolkata
+Which day is celebrated as Teacher’s Day in India?|5 September|14 November|2 October|26 January
+
+
+# ==== General Knowledge Questions.Txt ====
+
+Which planet is known as the Red Planet?|Mars|Venus|Earth|Jupiter
+Which is the largest planet in our solar system?|Jupiter|Saturn|Earth|Neptune
+Who invented the light bulb?|Thomas Edison|Nikola Tesla|Alexander Graham Bell|Einstein
+Which country gifted the Statue of Liberty to the USA?|France|UK|Germany|Italy
+What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth
+Which is the national animal of India?|Tiger|Lion|Elephant|Leopard
+Who discovered gravity?|Isaac Newton|Albert Einstein|Galileo Galilei|Archimedes
+Which is the longest river in the world?|Nile|Amazon|Ganga|Mississippi
+Which continent is the Sahara Desert located in?|Africa|Asia|Australia|South America
+Who wrote 'Romeo and Juliet'?|William Shakespeare|Charles Dickens|Jane Austen|George Orwell
+Which is the fastest land animal?|Cheetah|Horse|Leopard|Lion
+Which is the tallest mountain in the world?|Mount Everest|K2|Kangchenjunga|Makalu
+Who was the first man to step on the Moon?|Neil Armstrong|Buzz Aldrin|Yuri Gagarin|Michael Collins
+Which country is known as the Land of Kangaroos?|Australia|New Zealand|South Africa|USA
+Which is the largest ocean in the world?|Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean
+Which country hosted the 2016 Olympics?|Brazil|China|UK|Russia
+What is the currency of the USA?|Dollar|Euro|Pound|Yen
+Which scientist proposed the theory of relativity?|Albert Einstein|Isaac Newton|Nikola Tesla|Galileo
+Which gas do plants release during photosynthesis?|Oxygen|Carbon Dioxide|Nitrogen|Hydrogen
+What is the hardest natural substance on Earth?|Diamond|Gold|Iron|Platinum
+
+
+# ==== Science Facts Questions.Txt ====
+
+What is H2O commonly known as?|Water|Hydrogen|Oxygen|Salt
+Which planet is closest to the Sun?|Mercury|Venus|Mars|Earth
+Which gas is essential for respiration?|Oxygen|Carbon Dioxide|Nitrogen|Hydrogen
+What is the boiling point of water in Celsius?|100°C|90°C|110°C|120°C
+Which part of the plant conducts photosynthesis?|Leaf|Root|Stem|Flower
+Which device is used to measure temperature?|Thermometer|Barometer|Hygrometer|Altimeter
+Which gas do plants absorb during photosynthesis?|Carbon Dioxide|Oxygen|Nitrogen|Helium
+Which is the smallest planet in our solar system?|Mercury|Mars|Venus|Pluto
+Which is the process of water cycle evaporation?|Water to vapor|Vapor to water|Solid to liquid|Gas to solid
+Which scientist discovered penicillin?|Alexander Fleming|Louis Pasteur|Marie Curie|Einstein
+What is the chemical formula of table salt?|NaCl|H2O|CO2|O2
+Which is the main gas in Earth’s atmosphere?|Nitrogen|Oxygen|Carbon Dioxide|Helium
+Which energy is produced by moving water?|Hydropower|Solar|Wind|Geothermal
+What is the speed of light?|3x10^8 m/s|3x10^6 m/s|3x10^5 m/s|3x10^7 m/s
+Which organelle is known as the powerhouse of the cell?|Mitochondria|Nucleus|Ribosome|Golgi
+What is the study of stars called?|Astronomy|Astrology|Geology|Biology
+Which planet has the most moons?|Saturn|Jupiter|Uranus|Neptune
+What is the chemical symbol for gold?|Au|Ag|Pb|Fe
+Which scientist discovered the law of motion?|Newton|Einstein|Galileo|Tesla
+Which is the nearest star to Earth?|Sun|Alpha Centauri|Sirius|Polaris
+

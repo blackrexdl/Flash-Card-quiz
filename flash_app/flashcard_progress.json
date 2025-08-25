@@ -1,5 +1,106 @@
 {
-    "current_index": 0,
+    "current_index": 2,
     "score": 0,
-    "questions": []
+    "questions": [
+        {
+            "question": "Who developed Python?",
+            "answer": "Guido van Rossum",
+            "options": [
+                "Guido van Rossum",
+                "Bjarne Stroustrup",
+                "James Gosling",
+                "Dennis Ritchie"
+            ]
+        },
+        {
+            "question": "HTML stands for?",
+            "answer": "HyperText Markup Language",
+            "options": [
+                "HyperText Markup Language",
+                "HighText Machine Language",
+                "Hyperlinks and Text Markup",
+                "Home Tool Markup Language"
+            ]
+        },
+        {
+            "question": "What is the boiling point of water in Celsius?",
+            "answer": "100",
+            "options": [
+                "100",
+                "90",
+                "80",
+                "120"
+            ]
+        },
+        {
+            "question": "What is the largest mammal?",
+            "answer": "Blue Whale",
+            "options": [
+                "Blue Whale",
+                "Elephant",
+                "Giraffe",
+                "Hippopotamus"
+            ]
+        },
+        {
+            "question": "Which gas do humans breathe in?",
+            "answer": "Oxygen",
+            "options": [
+                "Oxygen",
+                "Carbon Dioxide",
+                "Nitrogen",
+                "Hydrogen"
+            ]
+        },
+        {
+            "question": "Which planet is known as the Red Planet?",
+            "answer": "Mars",
+            "options": [
+                "Mars",
+                "Earth",
+                "Jupiter",
+                "Venus"
+            ]
+        },
+        {
+            "question": "2 + 2 = ?",
+            "answer": "4",
+            "options": [
+                "4",
+                "3",
+                "5",
+                "6"
+            ]
+        },
+        {
+            "question": "Which company created Windows OS?",
+            "answer": "Microsoft",
+            "options": [
+                "Microsoft",
+                "Apple",
+                "Google",
+                "IBM"
+            ]
+        },
+        {
+            "question": "Which programming language is used for iOS development?",
+            "answer": "Swift",
+            "options": [
+                "Swift",
+                "Python",
+                "Java",
+                "C++"
+            ]
+        },
+        {
+            "question": "What is the capital of France?",
+            "answer": "Paris",
+            "options": [
+                "Paris",
+                "Lyon",
+                "Marseille",
+                "Nice"
+            ]
+        }
+    ]
 }
