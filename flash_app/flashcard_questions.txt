@@ -1,0 +1,10 @@
+What is the capital of France?|Paris|Lyon|Marseille|Nice
+2 + 2 = ?|4|3|5|6
+Which programming language is used for iOS development?|Swift|Python|Java|C++
+Who developed Python?|Guido van Rossum|Bjarne Stroustrup|James Gosling|Dennis Ritchie
+HTML stands for?|HyperText Markup Language|HighText Machine Language|Hyperlinks and Text Markup|Home Tool Markup Language
+Which planet is known as the Red Planet?|Mars|Earth|Jupiter|Venus
+What is the boiling point of water in Celsius?|100|90|80|120
+What is the largest mammal?|Blue Whale|Elephant|Giraffe|Hippopotamus
+Which company created Windows OS?|Microsoft|Apple|Google|IBM
+Which gas do humans breathe in?|Oxygen|Carbon Dioxide|Nitrogen|Hydrogen
